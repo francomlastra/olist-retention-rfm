@@ -116,4 +116,4 @@ concentra en la narrativa y la interpretación.
 
 **Franco Lastra** · Analista de Datos ·
 [francomlastra.github.io](https://francomlastra.github.io) ·
-[LinkedIn](https://www.linkedin.com/in/francomlastra)
+[LinkedIn](www.linkedin.com/in/franco-lastra-875410246)
